@@ -86,3 +86,4 @@ scripts/
 .expo
 dist/
 web-build/
+/yarn.lock
